@@ -7,7 +7,7 @@
             <form method="get" action="<?php echo base_url('katalog'); ?>" class="d-flex">
                 <input type="text" name="keyword" class="form-control" 
                        placeholder="Cari berdasarkan judul, pengarang, penerbit, ISBN..."
-                       value="<?php echo htmlspecialchars($keyword); ?>">
+                       value="<?php echo htmlspecialchars($keyword ?: ''); ?>">
                 <button type="submit" class="btn btn-warning">
                     <i class="bi bi-search"></i> Cari
                 </button>
